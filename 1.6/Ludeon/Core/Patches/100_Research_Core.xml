@@ -148,7 +148,7 @@
 			<li MayRequire="vanillaexpanded.gravship" Class="PatchOperationReplace">
 				<xpath>/Defs/WorkGiverDef[defName = "VGE_CollectGravdata"]/priorityInType</xpath>
 				<value>
-					<priorityInType>101</priorityInType>
+					<priorityInType>153</priorityInType>
 				</value>
 			</li>
 			
