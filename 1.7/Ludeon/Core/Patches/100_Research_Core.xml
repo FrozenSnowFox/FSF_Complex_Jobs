@@ -16,6 +16,7 @@
 			Research Reinvented - RR_AnalyseTerrain 150
 			Vanilla Gravship Expanded - VGE_CollectGravdata 150
 			Core - Hack 130
+			Silversol's maidnoid - SteelVivianHack 130
 			Biotech DLC - CreateXenogerm 120
 			Dubs Rimatomics - RimatomicsSuperviseResearch 120
 			Fantasy Biotech - VR_CreateXenogerm 120
@@ -29,6 +30,7 @@
 			Vanilla Quests Expanded The Generator - VQE_StudyGenetron 101
 			Core - Research 100
 			Gene Fabrication - GeneFab_DoBillsGeneBench 100
+			Silversol's maidnoid - SteelVivianResearch 100
 			Ushankas Biological Warfare - USH_VaccineResearch 100
 			Vanilla Races Expanded Androids - VREA_ModifyAndroid 100
 			Medieval Overhaul - DankPyon_OperateQuest 80 (Moved to FSFScan)
@@ -38,6 +40,8 @@
 			Altered Carbon 2 - AC_DoNeuralEditing 50
 			Ancient Mining Industry - BreadMo_QuestScan 50 (Moved to FSFScan)
 			Medieval Overhaul Toggleable Stuff - LongRangeScanMO 50 (Moved to FSFScan)
+			Silversol's maidnoid - SteelVivianGroundPenetratingScan 50 (Moved to FSFScan)
+			Silversol's maidnoid - SteelVivianLongRangeScan 50 (Moved to FSFScan)
 			Vanilla Gravship Expanded - VGE_OperateScannerCluster 50 (Moved to FSFScan)
 			Resource Drop Pod Redirection - PodHackScan 40 (Moved to FSFScan)
 			Worksites Expanded - OperatePulseEmitter 40 (Moved to FSFScan)
@@ -48,6 +52,15 @@
 			
 			<li Class="PatchOperationReplace">
 				<xpath>/Defs/WorkGiverDef[defName = "Hack"]/priorityInType</xpath>
+				<value>
+					<priorityInType>1000</priorityInType>
+				</value>
+			</li>
+			
+		<!-- Silversol's maidnoid - Hack Buildings -->
+			
+			<li MayRequire="silversol.consti" Class="PatchOperationReplace">
+				<xpath>/Defs/WorkGiverDef[defName = "SteelVivianHack"]/priorityInType</xpath>
 				<value>
 					<priorityInType>1000</priorityInType>
 				</value>
